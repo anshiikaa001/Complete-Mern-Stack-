@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alignment Example</title>
+    <style>
+        .container {
+            display: flex;
+            height: 200px;
+            border: 2px solid black;
+            margin-bottom: 20px;
+        }
+
+        .box {
+            width: 60px;
+            height: 60px;
+            background-color: lightcoral;
+            margin: 5px;
+            text-align: center;
+            line-height: 60px;
+            font-weight: bold;
+        }
+
+        .flex-start {
+            align-items: flex-start;
+        }
+
+        .flex-end {
+            align-items: flex-end;
+        }
+
+        .center {
+            align-items: center;
+        }
+
+        .stretch {
+            align-items: stretch;
+        }
+
+        .baseline {
+            align-items: baseline;
+        }
+    </style>
+</head>
+<body>
+
+<h2>align-items: flex-start</h2>
+<div class="container flex-start">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+</div>
+
+<h2>align-items: flex-end</h2>
+<div class="container flex-end">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+</div>
+
+<h2>align-items: center</h2>
+<div class="container center">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+</div>
+
+<h2>align-items: stretch</h2>
+<div class="container stretch">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+</div>
+
+<h2>align-items: baseline</h2>
+<div class="container baseline">
+    <div class="box" style="font-size: 20px;">A</div>
+    <div class="box" style="font-size: 30px;">B</div>
+    <div class="box" style="font-size: 15px;">C</div>
+</div>
+
+</body>
+</html>
